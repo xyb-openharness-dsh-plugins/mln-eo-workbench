@@ -1,0 +1,5 @@
+- insert:
+    - id: mlneo-main
+      name: "@xyb-community/mln-eo-workbench"
+      config:
+        root: !!js dshHomePath('mln-eo')
