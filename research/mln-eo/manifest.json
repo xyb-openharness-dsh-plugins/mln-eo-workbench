@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "disease": "Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions (MLN-TK / CEL / HES)",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T07:11:37.716Z",
+  "source": "clinicaltrials_gov",
+  "activeStatuses": [
+    "RECRUITING",
+    "NOT_YET_RECRUITING",
+    "ACTIVE_NOT_RECRUITING",
+    "ENROLLING_BY_INVITATION"
+  ],
+  "queries": [
+    "Myeloid/Lymphoid Neoplasms with Eosinophilia",
+    "Hypereosinophilic Syndrome",
+    "Chronic Eosinophilic Leukemia",
+    "FIP1L1-PDGFRA",
+    "FGFR1 Rearrangement"
+  ],
+  "rawUniqueCount": 46,
+  "excludedCount": 29,
+  "recordCount": 17,
+  "dbCount": 17,
+  "sourceStatusRows": 5,
+  "chinaSiteCount": 4,
+  "files": {
+    "trials.jsonl": {
+      "sha256": "2c3b0c3107fa3b761536b671a22c997ef883012838f8c5e531f8fda837059c9d",
+      "bytes": 80927
+    },
+    "trials.sqlite": {
+      "sha256": "376d4ffac787b91dfc83134690de5e38cbaf06ec6e4b5d7d82469e544a462086",
+      "bytes": 106496
+    },
+    "SUMMARY.md": {
+      "sha256": "0b3e3ef4985c08d91e890f56800116072ca5a014a4b2e11e308ad36a493cea74",
+      "bytes": 3497
+    }
+  }
+}
